@@ -11,14 +11,115 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet"
           integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
 
-    <title>My Bicycle Shop</title>
+    <!-- CSS Styling -->
+    <style>
+        .header-image {
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+            width: 100%;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            color: #4B0082;
+            background-color: #F0F8FF;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 1em;
+            line-height: 1.5;
+        }
+
+        h1 {
+            margin: 0;
+            margin-top: 0.67em;
+            font-weight: bold;
+            font-size: 2.5em;
+            line-height: 1.2;
+            color: #800080;
+        }
+
+        h2 {
+            margin: 0 0 1em;
+            font-size: 1.8em;
+            color: #4B0082;
+        }
+
+        p {
+            margin: 1em 0;
+            line-height: 1.6;
+        }
+
+        a:link,
+        a:visited {
+            color: #4B0082;
+            background-color: transparent;
+            text-decoration: none;
+        }
+
+        a:focus {
+            color: #fff;
+            background-color: #4B0082;
+            outline: 0;
+        }
+
+        a:hover,
+        a:active {
+            color: #fff;
+            background-color: #800080;
+        }
+
+        .container {
+            margin: 0 auto;
+            max-width: 60em;
+            background: #fff;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+        }
+
+        .navigation-primary ul {
+            margin: 0;
+            padding: 0;
+            list-style-type: none;
+        }
+
+        .navigation-primary li {
+            display: inline-block;
+            margin-right: 15px;
+        }
+
+        .navigation-primary a {
+            display: block;
+            padding: 10px 20px;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .navigation-primary a:hover,
+        .navigation-primary a:active {
+            background: #4B0082;
+        }
+
+        .footer-primary {
+            background-color: #800080;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+
+    <title>Angela's Snow Ice Shop</title>
 </head>
 <body>
 
 <div class="container">
-    <h1>Shop</h1>
+    <img src="/images/header_img.jpg" alt="Cupcakes Header Image" class="header-image">
+    <h1>Angela's Snow Ice Shop</h1>
     <hr>
-    <h2>Parts</h2>
+    <a href="/about" class="btn btn-info">About Angela's Snow Ice Shop</a>
+    <hr>
+    <h2>Snow Ice Flavors</h2>
     <form th:action="@{/mainscreen}">
         Filter: <input type="text" name="partkeyword" id="partkeyword" size="50" th:value="${partkeyword}" required />
         &nbsp;
@@ -50,7 +151,7 @@
         </tr>
         </tbody>
     </table>
-    <h2>Products</h2>
+    <h2>Signature Sets</h2>
     <form th:action="@{/mainscreen}">
         Filter: <input type="text" name="productkeyword" id="productkeyword" size="50" th:value="${productkeyword}" required />
         &nbsp;
@@ -86,6 +187,11 @@
         </tr>
         </tbody>
     </table>
+
+    <footer class="footer-primary">
+        Copyright &copy; Angela's Snow Ice Shop, 2024
+    </footer>
+
 </div>
 </body>
 </html>

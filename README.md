@@ -26,15 +26,25 @@ If you need additional support, please navigate to the course page and reach out
 Take this opportunity to create or add to a simple resume portfolio to highlight and showcase your work for future use in career search, experience, and education!
 
 ## NOTES
-All changes made from Parts C-J:
+Scenario: You are working for a company that licenses and customizes a software application to keep track of inventory in stores. Your job as a software developer is to customize this application to meet a specific customer’s needs.
+
+For my project, I have decided on a fictional company based on a Taiwanese business my mom would like to start someday. This business sells sweet snow ice or shaved ice, which is a flavored ice-based dessert from Taiwan that is shaved into razor-thin “ribbons,” making it look like fluffy snow. There are several snow ice flavors such as delicious strawberry, sweet boba milk tea, or plain vanilla. They arrange a variety of snow ice into signature sets that they can sell with extras that can include a drink or snack alongside it. These are popular throughout Asia (China, Taiwan, The Philippines, etc...). I dedicate this project to my mom because I like the idea of her plan to build her business.
+
+## All changes made from Parts C-J:
+
+Each note should include the prompt, file name, line number, and change.
 
 C.  Customize the HTML user interface for your customer’s application. The user interface should include the shop name, the product names, and the names of the parts.
 
 Files changed:
-1. file.java
-   1. line 1:
-   2. 
-2.
+1. mainscreen.html
+   1. lines 14-110: added CSS styling for the mainscreen page
+   2. line 112: changed shop name to "Angela's Snow Ice Shop" (originally was file line 14)
+   3. line 117: added a header image to the mainscreen page
+   4. line 118: changed H1 header to "Angela's Ice Snow Shop" (originally was file line 19)
+   5. line 122: changed H2 header for "Parts" to "Snow Ice Flavors" (originally was line 21)
+   6. line 154: changed H2 header for "Products" to "Signature Sets" (originally was line 53)
+   7. lines 191-193: added a footer to the mainscreen page with the business name & copyright date
 
 D.  Add an “About” page to the application to describe your chosen customer’s company to web viewers and include navigation to and from the “About” page and the main screen.
 
