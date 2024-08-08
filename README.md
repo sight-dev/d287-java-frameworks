@@ -49,9 +49,12 @@ Files changed:
 D.  Add an “About” page to the application to describe your chosen customer’s company to web viewers and include navigation to and from the “About” page and the main screen.
 
 Files changed:
-1. file.java
-    1. line 1:
-    2.
+1. mainscreen.html
+    1. line 120: added a Button linked to the About Us page, just below the page title
+2. MainScreenController.java
+   1. lines 57-60: added controller @GetMapping to enable access to About page.
+3. about.html
+   1. lines 1 - 128: added new about.html page with HTML layout and styling copied from mainscreen's styling.
 
 E.  Add a sample inventory appropriate for your chosen store to the application. You should have five parts and five products in your sample inventory and should not overwrite existing data in the database.
 

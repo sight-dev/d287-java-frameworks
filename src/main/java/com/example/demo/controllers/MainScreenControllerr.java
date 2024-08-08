@@ -40,16 +40,24 @@ public class MainScreenControllerr {
         this.partService=partService;
         this.productService=productService;
     }
+    @SuppressWarnings("SameReturnValue")
     @GetMapping("/mainscreen")
     public String listPartsandProducts(Model theModel, @Param("partkeyword") String partkeyword, @Param("productkeyword") String productkeyword){
         //add to the sprig model
         List<Part> partList=partService.listAll(partkeyword);
         theModel.addAttribute("parts",partList);
         theModel.addAttribute("partkeyword",partkeyword);
-    //    theModel.addAttribute("products",productService.findAll());
+        //    theModel.addAttribute("products",productService.findAll());
         List<Product> productList=productService.listAll(productkeyword);
         theModel.addAttribute("products", productList);
         theModel.addAttribute("productkeyword",productkeyword);
         return "mainscreen";
     }
+
+    @SuppressWarnings("SameReturnValue")
+    @GetMapping("/about")
+    public String about() {
+        return "about";
+    }
+
 }
