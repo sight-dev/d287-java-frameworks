@@ -50,7 +50,7 @@ D.  Add an “About” page to the application to describe your chosen customer�
 
 Files changed:
 1. mainscreen.html
-    1. line 120: added a Button linked to the About Us page, just below the page title
+   1. line 120: added a Button linked to the About Us page, just below the page title
 2. MainScreenController.java
    1. lines 57-60: added controller @GetMapping to enable access to About page.
 3. about.html
@@ -59,9 +59,10 @@ Files changed:
 E.  Add a sample inventory appropriate for your chosen store to the application. You should have five parts and five products in your sample inventory and should not overwrite existing data in the database.
 
 Files changed:
-1. file.java
-    1. line 1:
-    2.
+1. BootStrapData.java
+   1. lines 27-33 - added a new repo for in-house parts
+   2. lines 43-128 - added 5 new parts to the repository including 2 in-house and 3 outsourced parts
+   3. lines 131-151: added 5 new products to product repository
 
 F.  Add a “Buy Now” button to your product list. Your “Buy Now” button must meet each of the following parameters:
 
