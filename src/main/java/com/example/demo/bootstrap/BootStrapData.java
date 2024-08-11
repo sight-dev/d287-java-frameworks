@@ -49,6 +49,8 @@ public class BootStrapData implements CommandLineRunner {
         ip1.setName("mango");
         ip1.setPrice(4.00);
         ip1.setInv(20);
+        ip1.setMinInv(1);
+        ip1.setMaxInv(100);
         inhousePartRepository.save(ip1);
         InhousePart thePart=null;
         inhouseParts=(List<InhousePart>) inhousePartRepository.findAll();
@@ -61,6 +63,8 @@ public class BootStrapData implements CommandLineRunner {
         ip2.setName("strawberry");
         ip2.setPrice(3.00);
         ip2.setInv(20);
+        ip2.setMinInv(1);
+        ip2.setMaxInv(100);
         inhousePartRepository.save(ip2);
         thePart=null;
         inhouseParts=(List<InhousePart>) inhousePartRepository.findAll();
@@ -83,6 +87,8 @@ public class BootStrapData implements CommandLineRunner {
         op1.setInv(20);
         op1.setPrice(10.00);
         op1.setId(700);
+        op1.setMinInv(1);
+        op1.setMaxInv(100);
         outsourcedPartRepository.save(op1);
         OutsourcedPart theOutPart=null;
         outsourcedParts=(List<OutsourcedPart>) outsourcedPartRepository.findAll();
@@ -98,6 +104,8 @@ public class BootStrapData implements CommandLineRunner {
         op2.setInv(100);
         op2.setPrice(15.00);
         op2.setId(705);
+        op2.setMinInv(1);
+        op2.setMaxInv(100);
         outsourcedPartRepository.save(op2);
         theOutPart=null;
         outsourcedParts=(List<OutsourcedPart>) outsourcedPartRepository.findAll();
@@ -107,13 +115,15 @@ public class BootStrapData implements CommandLineRunner {
 
         System.out.println(theOutPart.getCompanyName());
 
-        OutsourcedPart op5= new OutsourcedPart();
-        op5.setCompanyName("Nabisco");
-        op5.setName("oreo");
-        op5.setInv(50);
-        op5.setPrice(3.50);
-        op5.setId(710);
-        outsourcedPartRepository.save(op5);
+        OutsourcedPart op3= new OutsourcedPart();
+        op3.setCompanyName("Nabisco");
+        op3.setName("oreo");
+        op3.setInv(50);
+        op3.setPrice(3.50);
+        op3.setId(710);
+        op3.setMinInv(1);
+        op3.setMaxInv(100);
+        outsourcedPartRepository.save(op3);
         theOutPart=null;
         outsourcedParts=(List<OutsourcedPart>) outsourcedPartRepository.findAll();
         for(OutsourcedPart part:outsourcedParts){

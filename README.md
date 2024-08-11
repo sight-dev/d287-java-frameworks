@@ -96,9 +96,33 @@ G.  Modify the parts to track maximum and minimum inventory by doing the followi
 •  Modify the code to enforce that the inventory is between or at the minimum and maximum value.
 
 Files changed/created:
-1. file.java
-    1. line 1:
-    2.
+1. Part.java
+   1. lines 30-34: added 2 new variables (minInv, maxInv) using @Min annotation for minInv and maxInv
+   2. lines 44-50 and 52-59: added a default minimum inventory and max inventory values (0,100) to both default contructors for Part
+   3. lines 101-113: added 4 new getter and setter methods to get and set both minInv and maxInv
+   4. lines 137-143: added validateLimits() method for Part class 
+   This new method ensures that no inventory value can fall below or rise above the set min/max values.
+2. InhousePart.java
+   1. lines 18-19: added values for min & max inventory to make sure a default value is set
+3. OutsourcedPart.java
+   1. lines 18-19: added values for min & max inventory to make sure a default value is set
+4. mainscreen.html
+   1. lines 139-140: added table headers for Minimum Inventory and Maximum Inventory to display these in the table
+   2. Lines 149-150: added table rows (td) for min inv and max inv
+5. BootStrapData.java
+   1. lines 52-53, 66-67, 90-91, 107-108, 124-125: added the set MinInv and MaxInv values for each inhouse and outsourced part
+6. InhousePartForm.html
+   1. lines 26-30: added 2 fields for entering the minimum & maximum inventory thresholds to this form
+7. OutsourcedPartForm.html
+   1. lines 28-32: added 2 entry fields to this web form to let the user be able to enter min & max inventory limits
+8. application.properties
+   1. line 6: changed the location of the persistent database file to "snow-ice-products-db"
+9. PartServiceImpl.java
+   1. line 59: added code to call the validateLimits method as part of the save method
+10. InhousePartServiceImpl.java
+    1. line 54: added code to call the validateLimits method as part of the save method
+11. OutsourcedPartServiceImpl.java
+    1. line 52: added code to call the validateLimits method as part of the save method
 
 H.  Add validation for between or at the maximum and minimum fields. The validation must include the following:
 

@@ -18,9 +18,9 @@ import java.util.Optional;
 
 @Service
 public class PartServiceImpl implements PartService{
-        private PartRepository partRepository;
+    private PartRepository partRepository;
 
-        @Autowired
+    @Autowired
 
     public PartServiceImpl(PartRepository partRepository) {
         this.partRepository = partRepository;
@@ -56,8 +56,8 @@ public class PartServiceImpl implements PartService{
 
     @Override
     public void save(Part thePart) {
-            partRepository.save(thePart);
-
+        thePart.validateLimits();
+        partRepository.save(thePart);
     }
 
     @Override
