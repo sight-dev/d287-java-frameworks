@@ -36,7 +36,7 @@ Each note should include the prompt, file name, line number, and change.
 
 C.  Customize the HTML user interface for your customer’s application. The user interface should include the shop name, the product names, and the names of the parts.
 
-Files changed:
+Files changed/created:
 1. mainscreen.html
    1. lines 14-110: added CSS styling for the mainscreen page
    2. line 112: changed shop name to "Angela's Snow Ice Shop" (originally was file line 14)
@@ -48,17 +48,17 @@ Files changed:
 
 D.  Add an “About” page to the application to describe your chosen customer’s company to web viewers and include navigation to and from the “About” page and the main screen.
 
-Files changed:
+Files changed/created:
 1. mainscreen.html
    1. line 120: added a Button linked to the About Us page, just below the page title
 2. MainScreenController.java
    1. lines 57-60: added controller @GetMapping to enable access to About page.
-3. about.html
+3. (NEW) about.html
    1. lines 1 - 128: added new about.html page with HTML layout and styling copied from mainscreen's styling.
 
 E.  Add a sample inventory appropriate for your chosen store to the application. You should have five parts and five products in your sample inventory and should not overwrite existing data in the database.
 
-Files changed:
+Files changed/created:
 1. BootStrapData.java
    1. lines 27-33 - added a new repo for in-house parts
    2. lines 43-128 - added 5 new parts to the repository including 2 in-house and 3 outsourced parts
@@ -72,10 +72,16 @@ F.  Add a “Buy Now” button to your product list. Your “Buy Now” button m
 
 •  Display a message that indicates the success or failure of a purchase.
 
-Files changed:
-1. file.java
-    1. line 1:
-    2.
+Files changed/created:
+1. mainscreen.html
+    1. Line 186: added a line to create the Buy Now button next to the Product Add/Delete code
+2. (NEW) BuyProductController.java
+   1. lines 1-44: new Controller for "Buy Product" button on mainscreen.html:
+   This controller creates a buyProduct method to check whether the buyer's selection is currently in stock. if in stock, will return a page that the purchase is successful (buysuccess.html) If out of stock, returns a page that displays a failed purchase (buyfailure.html)
+3. (NEW) buysuccess.html
+   1. lines 1-12: Added a new HTML file code which displays "Your purchase is successful" and a thank-you message in response to a successful purchase of the product.
+4. (NEW) buyfailure.html
+   1. lines 1-12: Added a new HTML file code which displays "Your purchase failed" and a message explaining why (product may be out of stock) in response to a failed purchase of the product.
 
 G.  Modify the parts to track maximum and minimum inventory by doing the following:
 
@@ -89,7 +95,7 @@ G.  Modify the parts to track maximum and minimum inventory by doing the followi
 
 •  Modify the code to enforce that the inventory is between or at the minimum and maximum value.
 
-Files changed:
+Files changed/created:
 1. file.java
     1. line 1:
     2.
@@ -102,21 +108,21 @@ H.  Add validation for between or at the maximum and minimum fields. The validat
 
 •  Display error messages when adding and updating parts if the inventory is greater than the maximum.  
 
-Files changed:
+Files changed/created:
 1. file.java
     1. line 1:
     2.
 
 I.  Add at least two unit tests for the maximum and minimum fields to the PartTest class in the test package. 
 
-Files changed:
+Files changed/created:
 1. file.java
     1. line 1:
     2.
 
 J.  Remove the class files for any unused validators in order to clean your code.
 
-Files changed:
+Files changed/created:
 1. file.java
     1. line 1:
     2.
