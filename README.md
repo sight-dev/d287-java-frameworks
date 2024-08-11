@@ -165,3 +165,5 @@ Files changed/created:
 J.  Remove the class files for any unused validators in order to clean your code.
 
 Files changed/created/deleted:
+1. (DELETED) DeletePartValidator.java
+2. (DELETED) ValidDeletePart.java
