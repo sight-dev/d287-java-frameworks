@@ -133,9 +133,28 @@ H.  Add validation for between or at the maximum and minimum fields. The validat
 •  Display error messages when adding and updating parts if the inventory is greater than the maximum.  
 
 Files changed/created:
-1. file.java
-    1. line 1:
-    2.
+1. (NEW) ValidMinimum.java
+   1. lines 1-23: added custom error message for minimum inventory when updating parts which are used in products. "Part count falls below set minimum"
+2. (NEW) MinimumValidator.java
+   1. lines 1-31: added code that validates that the inventory level of a Part is greater than its minimum inventory level.
+3. Part.java
+   1. lines 4, 20: added an import of ValidMinimum and the annotation of ValidMinimum
+   2. lines 3, 21: added an import of ValidMaximum and the annotation of ValidMaximum
+4. EnufPartsValidator.java
+   1. lines 28-46: Edited to add validation logic to the isValid method to check for minimum inventory:
+   added new logic to check for min value of remaining Parts when decrementing Product inventory for any purchase
+   Added new error messages using ConstraintValidatorContext to provide custom error messages within isValid method "Insufficient inventory for part: (Name of Part)"
+5. (NEW) ValidMaximum.java
+   1. lines 1-25: added to display error messages when adding and updating parts if the inventory is greater than the maximum.
+6. (NEW) MaximumValidator.java
+   1. lines 1-30: added code that validates that the inventory level of a Part is less than its maximum inventory level.
+7. InhousePartForm.html
+   1. lines 32-36: added to display error messages within the POST section of this HTML form
+8. OutsourcedPartForm.html
+   1. lines 33-37: added to display error messages within the POST section of this HTML form
+9. BootStrapData.java
+    1. lines 45, 83, 150: added an if statement to prevent part and product duplication
+    Not until this part, I realized that the parts and products were duplicating after starting the app. So I added this to stop that from happening again.
 
 I.  Add at least two unit tests for the maximum and minimum fields to the PartTest class in the test package. 
 
