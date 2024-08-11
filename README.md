@@ -159,14 +159,9 @@ Files changed/created:
 I.  Add at least two unit tests for the maximum and minimum fields to the PartTest class in the test package. 
 
 Files changed/created:
-1. file.java
-    1. line 1:
-    2.
+1. PartTest.java
+    1. lines 160-195: added code to create 4 unit test for the getter and setter methods for Minimum & Maximum inventory within the Part class
 
 J.  Remove the class files for any unused validators in order to clean your code.
 
-Files changed/created:
-1. file.java
-    1. line 1:
-    2.
-2.
+Files changed/created/deleted:
